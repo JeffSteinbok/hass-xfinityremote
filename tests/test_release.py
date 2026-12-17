@@ -64,7 +64,7 @@ def test_mode_change_requires_tests(base):
     set_version("1.2.4")
     git("add", "-A")
     git("update-index", "--chmod=+x", CONFIG)
-    commit()
+    git("commit", "-qm", "test")
     assert version_only(base) == ""
 
 
