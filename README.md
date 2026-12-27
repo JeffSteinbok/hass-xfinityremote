@@ -1,9 +1,9 @@
 # Xfinity Remote for Home Assistant
 
-[![hacs_badge](https://img.shields.io/badge/HACS-Custom-41BDF5.svg?style=for-the-badge)](https://github.com/hacs/integration)
+[![Install on Home Assistant](https://img.shields.io/badge/Home%20Assistant-Install-03A9F4?style=flat&logo=homeassistant&logoColor=white)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=JeffSteinbok&repository=hass-xfinityremote&category=integration)
+[![Latest stable release](https://img.shields.io/github/v/release/JeffSteinbok/hass-xfinityremote?style=flat&logo=github&label=Release)](https://github.com/JeffSteinbok/hass-xfinityremote/releases/latest)
 
 [![CI Validation](https://github.com/JeffSteinbok/hass-xfinityremote/actions/workflows/ci.yaml/badge.svg)](https://github.com/JeffSteinbok/hass-xfinityremote/actions/workflows/ci.yaml)
-[![HACS Validation](https://github.com/JeffSteinbok/hass-xfinityremote/actions/workflows/hacs_validate.yaml/badge.svg)](https://github.com/JeffSteinbok/hass-xfinityremote/actions/workflows/hacs_validate.yaml)
 [![hassfest Validation](https://github.com/JeffSteinbok/hass-xfinityremote/actions/workflows/hassfest.yaml/badge.svg)](https://github.com/JeffSteinbok/hass-xfinityremote/actions/workflows/hassfest.yaml)
 [![Release Automation](https://github.com/JeffSteinbok/hass-xfinityremote/actions/workflows/release.yaml/badge.svg)](https://github.com/JeffSteinbok/hass-xfinityremote/actions/workflows/release.yaml)
 
@@ -53,13 +53,16 @@ something I'm doing for fun.
 
 ## Installation
 
-### HACS (Recommended)
+### Marketplace (Home Assistant 2026.11 and later)
 
-1. Open `HACS`.
-2. Open the ⋮ menu (top right) and choose `Custom repositories`.
-3. Add `https://github.com/JeffSteinbok/hass-xfinityremote` with the type `Integration`.
-4. Search `Xfinity Remote`, open it, and click `Download`.
-5. Restart Home Assistant.
+Use the **Home Assistant Install** badge above or search for **Xfinity Remote**
+in **Settings → Marketplace**. Open `JeffSteinbok/hass-xfinityremote` and select **Install**.
+
+### HACS (legacy)
+
+1. Open HACS and search for **Xfinity Remote**.
+2. Select **Xfinity Remote** and click **Download**.
+3. Restart Home Assistant.
 
 ### Manually
 
